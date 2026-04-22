@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #020617 0%, #071133 45%, #020617 100%);
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 20px 14px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hero-card {
+  width: 100%;
+  padding: 24px 20px;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #ffb86b 0%, #d86df5 100%);
+  color: #111;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 8px 12px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.hero-card h1 {
+  font-size: 2.1rem;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 22px;
+  max-width: 260px;
+}
+
+.botao-principal {
+  border: none;
+  background: #0f172a;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.botao-principal:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.info-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 20px 18px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, border 0.2s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-3px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.info-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* telas maiores */
+@media (min-width: 768px) {
+  .app {
+    padding: 40px 20px;
+    align-items: center;
+  }
+
+  .container {
+    max-width: 900px;
+  }
+
+  .hero-card {
+    padding: 36px;
+  }
+
+  .hero-card h1 {
+    font-size: 3rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
